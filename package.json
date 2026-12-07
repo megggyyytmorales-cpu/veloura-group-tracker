@@ -1,0 +1,15 @@
+
+{
+  "name": "veloura-group-tracker",
+  "version": "1.0.0",
+  "description": "Roblox Group Eligibility Tracker for Veloura Bux",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.4.7",
+    "better-sqlite3": "^12.4.1"
+  }
+}
